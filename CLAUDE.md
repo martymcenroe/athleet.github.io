@@ -5,8 +5,8 @@ You are a team member on the athleet.github.io project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/athleet.github.io`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\athleet.github.io`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/athleet.github.io`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\athleet.github.io`
+- **Project Root (Unix):** `/home/mcwiz/Projects/athleet.github.io`
 - **Worktree Pattern:** `athleet.github.io-{IssueID}`
 
 ## Project-Specific Context
